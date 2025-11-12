@@ -1,0 +1,13 @@
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:19 +0700] "GET /untitled1 HTTP/1.1" 302 -
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:19 +0700] "GET /untitled1/ HTTP/1.1" 200 2889
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:19 +0700] "GET /untitled1/css/global.css HTTP/1.1" 200 41602
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:21 +0700] "GET /favicon.ico HTTP/1.1" 404 683
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:22 +0700] "GET /untitled1/about.html HTTP/1.1" 200 19316
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:22 +0700] "GET /untitled1/image/AvtUser.jpg HTTP/1.1" 200 45760
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:26 +0700] "GET /untitled1/submit.html HTTP/1.1" 200 19423
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:26 +0700] "GET /untitled1/image/Logo.jpg HTTP/1.1" 200 44347
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:26 +0700] "GET /untitled1/script/script.js HTTP/1.1" 200 15903
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:40 +0700] "GET /untitled1/contact.html HTTP/1.1" 200 5090
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:40 +0700] "GET /untitled1/image/BgContact.jpg HTTP/1.1" 200 29051
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:00:47 +0700] "GET /untitled1/index.html HTTP/1.1" 200 2889
+0:0:0:0:0:0:0:1 - - [06/Nov/2025:22:58:29 +0700] "GET /untitled1 HTTP/1.1" 302 -
